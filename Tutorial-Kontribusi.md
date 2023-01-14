@@ -18,12 +18,14 @@
 
     <a href="https://user-images.githubusercontent.com/19289785/211520495-f87955f7-28f6-4be9-889b-c0f19d8e2fa9.png" target="_blank"><img src="https://user-images.githubusercontent.com/19289785/211520495-f87955f7-28f6-4be9-889b-c0f19d8e2fa9.png" width=600 alt="image"></a>
 
-6. kalo udah selesai ngedit, simpan dgn meng-klik tombol commit, sebelumnya isi dulu "pesan" commit-nya, misalnya
+6. kalo udah selesai ngedit, simpan dgn meng-klik tombol commit, sebelumnya isi dulu "pesan" commit-nya, misalnya:
 
-    `"Update scout.md ditemani ayangbeb"`
-
-    taraaa! selesai 
+    `"chore: terjemahan untuk file scout.md"`
 
     <a href="https://user-images.githubusercontent.com/19289785/211520568-fd1ad080-b4d4-459d-8692-7f2496118b4d.png" target="_blank"><img src="https://user-images.githubusercontent.com/19289785/211520568-fd1ad080-b4d4-459d-8692-7f2496118b4d.png" width=600 alt="image"></a>
+
+7. Jika terjemahan telah selesai, lakukan _pull request_ ke _branch_ yang sesuai pada _repository_ [lara-army/dokumentasi-laravel](https://github.com/lara-army/dokumentasi-laravel/)
+
+8. Kami akan melakukan peninjauan untuk terjemahan Anda, silahkan menerjemahkan halaman yang lain sembari menunggu hasil peninjauan.
 
 Credit: [@wokeh](https://github.com/wokeh)
