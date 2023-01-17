@@ -26,6 +26,10 @@
 
 7. Jika terjemahan telah selesai, lakukan _pull request_ ke _branch_ yang sesuai pada _repository_ [lara-army/dokumentasi-laravel](https://github.com/lara-army/dokumentasi-laravel/)
 
-8. Kami akan melakukan peninjauan untuk terjemahan Anda, silahkan menerjemahkan halaman yang lain sembari menunggu hasil peninjauan.
+    <a href="https://user-images.githubusercontent.com/19289785/212799224-14071a0d-36af-46bd-ac80-cfa87e193776.png" target="_blank"><img src="https://user-images.githubusercontent.com/19289785/212799224-14071a0d-36af-46bd-ac80-cfa87e193776.png" width=600 alt="image"></a>
+
+    <a href="https://user-images.githubusercontent.com/19289785/212799745-a2a63607-7cec-4937-a379-df58791946a2.png" target="_blank"><img src="https://user-images.githubusercontent.com/19289785/212799745-a2a63607-7cec-4937-a379-df58791946a2.png" width=600 alt="image"></a>
+
+8. Kami akan melakukan peninjauan untuk terjemahan Anda, silahkan menerjemahkan halaman yang lain sembari menunggu hasil peninjauan. Terima kasih telah berkontribusi! 🎉
 
 Credit: [@wokeh](https://github.com/wokeh)
